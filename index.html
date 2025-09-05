@@ -4,35 +4,121 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sabyasachi Sahoo | Senior Front-End Developer</title>
+  <meta name="description" content="Sabyasachi Sahoo is a Senior Front-End Developer with 10+ years of experience in React, Angular, Vue.js, and enterprise web applications. Explore projects, skills, and professional background.">
+  <link rel="canonical" href="https://developersabya.github.io/" />
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://developersabya.github.io/">
+  <meta property="og:title" content="Sabyasachi Sahoo | Senior Front-End Developer">
+  <meta property="og:description" content="Senior Front-End Developer with 10+ years of experience in React, Angular, Vue.js, and enterprise web applications. View projects, skills, and more.">
+  <meta property="og:image" content="https://developersabya.github.io/Photo.jpg">
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://developersabya.github.io/">
+  <meta name="twitter:title" content="Sabyasachi Sahoo | Senior Front-End Developer">
+  <meta name="twitter:description" content="Senior Front-End Developer with 10+ years of experience in React, Angular, Vue.js, and enterprise web applications. View projects, skills, and more.">
+  <meta name="twitter:image" content="https://developersabya.github.io/Photo.jpg">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Sabyasachi Sahoo",
+      "url": "https://developersabya.github.io/",
+      "image": "https://developersabya.github.io/Photo.jpg",
+      "jobTitle": "Senior Front-End Developer",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Deloitte"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Government College of Engineering, Keonjhar"
+      },
+      "sameAs": [
+        "https://linkedin.com/in/developersabya",
+        "https://github.com/developerSabya"
+      ]
+    }
+  </script>
   <style>
     body {
-      font-family: Arial, sans-serif;
+      font-family: 'Montserrat', Arial, sans-serif;
       margin: 0;
       line-height: 1.6;
       background: #f8f9fa;
       color: #333;
+      animation: fadeIn 1.2s;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
     }
     header {
-      background: #222;
+      background: linear-gradient(90deg, #222 60%, #0077cc 100%);
       color: #fff;
-      padding: 2rem 1rem;
+      padding: 2.5rem 1rem 2rem 1rem;
       text-align: center;
+      position: relative;
+    }
+    .profile-img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #fff;
+      margin-bottom: 1rem;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+    }
+    .social-icons {
+      margin-top: 0.5rem;
+    }
+    .social-icons a {
+      display: inline-block;
+      margin: 0 0.5rem;
+      color: #fff;
+      font-size: 1.5rem;
+      transition: color 0.2s;
+    }
+    .social-icons a:hover {
+      color: #ffd700;
     }
     header h1 {
       margin: 0;
-      font-size: 2.5rem;
+      font-size: 2.7rem;
+      letter-spacing: 1px;
     }
     header p {
       margin: 0.5rem 0;
+      font-size: 1.1rem;
+    }
+    .contact-links a {
+      color: #ffd700;
+      text-decoration: none;
+      margin: 0 0.3rem;
+      font-weight: 500;
+    }
+    .contact-links a:hover {
+      text-decoration: underline;
     }
     section {
       padding: 2rem 10%;
+      background: #fff;
+      margin-bottom: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+    }
+    section:nth-of-type(even) {
+      background: #f1f6fa;
     }
     h2 {
-      border-bottom: 2px solid #444;
+      border-bottom: 2px solid #0077cc;
       padding-bottom: 0.3rem;
       margin-bottom: 1rem;
-      color: #222;
+      color: #0077cc;
+      font-size: 1.5rem;
     }
     ul {
       list-style-type: square;
@@ -41,29 +127,93 @@
     .job {
       margin-bottom: 1.5rem;
     }
+    .projects {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+    .project-card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+      padding: 1rem 1.2rem;
+      flex: 1 1 260px;
+      min-width: 220px;
+      max-width: 320px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .project-card:hover {
+      transform: translateY(-6px) scale(1.03);
+      box-shadow: 0 6px 24px rgba(0,123,204,0.13);
+    }
+    .project-card h4 {
+      margin: 0 0 0.5rem 0;
+      color: #222;
+    }
+    .project-card p {
+      margin: 0;
+      font-size: 0.98rem;
+    }
     footer {
       background: #222;
       color: #fff;
       text-align: center;
       padding: 1rem;
       margin-top: 2rem;
+      font-size: 1rem;
     }
-    a {
-      color: #0077cc;
-      text-decoration: none;
-    }
-    a:hover {
-      text-decoration: underline;
+    @media (max-width: 700px) {
+      section {
+        padding: 1.2rem 2vw;
+      }
+      .projects {
+        flex-direction: column;
+        gap: 1rem;
+      }
     }
   </style>
 </head>
 <body>
 
   <header>
+  <img src="Photo.jpg" alt="Sabyasachi Sahoo" class="profile-img" />
     <h1>Sabyasachi Sahoo</h1>
-    <p>Bengaluru, Karnataka | +91-7205193959 | <a href="mailto:sss193959@gmail.com">sss193959@gmail.com</a></p>
-    <p><a href="https://linkedin.com/in/developersabya" target="_blank">LinkedIn</a></p>
+    <p>Bengaluru, Karnataka | 
+      <span class="contact-links">
+        <a href="tel:+917205193959" title="Call">+91-7205193959</a> |
+        <a href="mailto:sss193959@gmail.com" title="Email">sss193959@gmail.com</a>
+      </span>
+    </p>
+    <div class="social-icons">
+      <a href="https://linkedin.com/in/developersabya" target="_blank" title="LinkedIn" aria-label="LinkedIn">
+        <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24" style="vertical-align:middle;"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.268c-.966 0-1.75-.784-1.75-1.75s.784-1.75 1.75-1.75 1.75.784 1.75 1.75-.784 1.75-1.75 1.75zm15.5 11.268h-3v-5.604c0-1.337-.025-3.063-1.868-3.063-1.868 0-2.154 1.459-2.154 2.967v5.7h-3v-10h2.881v1.367h.041c.401-.761 1.381-1.563 2.844-1.563 3.042 0 3.604 2.003 3.604 4.605v5.591z"/></svg>
+      </a>
+      <a href="https://github.com/developerSabya" target="_blank" title="GitHub" aria-label="GitHub">
+        <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24" style="vertical-align:middle;"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.416-4.042-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.084-.729.084-.729 1.205.084 1.84 1.236 1.84 1.236 1.07 1.834 2.809 1.304 3.495.997.108-.775.418-1.305.762-1.605-2.665-.305-5.466-1.334-5.466-5.931 0-1.31.469-2.381 1.236-3.221-.124-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.553 3.297-1.23 3.297-1.23.653 1.653.242 2.873.119 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.803 5.624-5.475 5.921.43.371.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576 4.765-1.588 8.199-6.084 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+      </a>
+    </div>
   </header>
+  <section>
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h4>Trading Platform</h4>
+        <p>React-based real-time trading dashboard, micro frontends, and OpenAI-powered Q&A automation.</p>
+      </div>
+      <div class="project-card">
+        <h4>Salesforce LWC + React Portal</h4>
+        <p>Hybrid portal for enterprise clients, boosting user adoption and scalability.</p>
+      </div>
+      <div class="project-card">
+        <h4>Investment Dashboards</h4>
+        <p>Angular/Vue/TypeScript dashboards with accessibility and dynamic data visualizations.</p>
+      </div>
+      <div class="project-card">
+        <h4>Generative AI Integrations</h4>
+        <p>Integrated OpenAI APIs for automation and smart search in enterprise apps.</p>
+      </div>
+    </div>
+  </section>
 
   <section>
     <h2>Professional Summary</h2>
